@@ -41,8 +41,8 @@ The sentences come from fixed rules in the code. The site does not use AI to wri
 You need [Node.js](https://nodejs.org/). Version 21 or later is needed to run the tests, and the project was last checked on version 24.
 
 ```bash
-git clone https://github.com/y-mohitha/filesure_project.git
-cd filesure_project
+git clone https://github.com/y-mohitha/chronical_project.git
+cd chronical_project
 npm start
 ```
 
