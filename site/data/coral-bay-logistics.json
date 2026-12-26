@@ -1,0 +1,168 @@
+{
+  "note": "This company and every figure are made up.",
+  "company": "Coral Bay Logistics Private Limited",
+  "filings": [
+    {
+      "id": "L1001",
+      "form": "Incorporation",
+      "filed": "2016-07-11",
+      "financial_year": null,
+      "directors": [
+        "Nila Dev",
+        "Kiran Roy"
+      ],
+      "capital_inr": 500000
+    },
+    {
+      "id": "L1014",
+      "form": "Accounts",
+      "filed": "2017-10-28",
+      "financial_year": "2016-17",
+      "unit": "rupees",
+      "revenue": 3200000,
+      "profit": -220000
+    },
+    {
+      "id": "L1015",
+      "form": "Annual return",
+      "filed": "2017-11-26",
+      "financial_year": "2016-17",
+      "shareholders": 2
+    },
+    {
+      "id": "L1042",
+      "form": "Accounts",
+      "filed": "2018-10-30",
+      "financial_year": "2017-18",
+      "unit": "lakhs",
+      "revenue": 80,
+      "profit": 6
+    },
+    {
+      "id": "L1043",
+      "form": "Annual return",
+      "filed": "2018-11-29",
+      "financial_year": "2017-18",
+      "shareholders": 2
+    },
+    {
+      "id": "L1077",
+      "form": "Share allotment",
+      "filed": "2019-02-15",
+      "financial_year": null,
+      "shares": 15000,
+      "raised_inr": 4500000
+    },
+    {
+      "id": "L1081",
+      "form": "Accounts",
+      "filed": "29/10/2019",
+      "financial_year": "2018-19",
+      "unit": "lakhs",
+      "revenue": 150,
+      "profit": 14
+    },
+    {
+      "id": "L1081",
+      "form": "Accounts",
+      "filed": "2019-10-29",
+      "financial_year": "2018-19",
+      "unit": "lakhs",
+      "revenue": 150,
+      "profit": 14
+    },
+    {
+      "id": "L1102",
+      "form": "Loan registered",
+      "filed": "2020-01-20",
+      "financial_year": null,
+      "lender": "Fictional Harbour Bank",
+      "amount_inr": 6000000
+    },
+    {
+      "id": "L1129",
+      "form": "Accounts",
+      "filed": "2021-01-12",
+      "financial_year": "2019-20",
+      "unit": "lakhs",
+      "revenue": 120,
+      "profit": -10
+    },
+    {
+      "id": "L1130",
+      "form": "Director left",
+      "filed": "2020-12-02",
+      "financial_year": null,
+      "name": "Kiran Roy"
+    },
+    {
+      "id": "L1131",
+      "form": "Director joined",
+      "filed": "2020-12-02",
+      "financial_year": null,
+      "name": "Riya Das"
+    },
+    {
+      "id": "L1166",
+      "form": "Accounts",
+      "filed": "2022-10-27",
+      "financial_year": "2021-22",
+      "unit": "lakhs",
+      "revenue": 300,
+      "profit": 21
+    },
+    {
+      "id": "L1171",
+      "form": "Accounts",
+      "filed": "2022-12-15",
+      "financial_year": "2021-22",
+      "unit": "lakhs",
+      "revenue": 320,
+      "profit": 24,
+      "note": "Revised"
+    },
+    {
+      "id": "L1190",
+      "form": "Loan repaid",
+      "filed": "2019-06-30",
+      "financial_year": null,
+      "lender": "Fictional Harbour Bank",
+      "amount_inr": 6000000
+    },
+    {
+      "id": "L1204",
+      "form": "Accounts",
+      "filed": "2023-10-29",
+      "financial_year": "2022-23",
+      "unit": "crores",
+      "revenue": 5,
+      "profit": 0.45
+    },
+    {
+      "id": "L1205",
+      "form": "Annual return",
+      "filed": "2023-11-28",
+      "financial_year": "2022-23",
+      "shareholders": 5
+    },
+    {
+      "id": "L1239",
+      "form": "Accounts",
+      "filed": "2024-10-30",
+      "financial_year": "2023-24",
+      "unit": "lakhs",
+      "revenue": 800,
+      "profit": 96
+    },
+    {
+      "id": "L1266",
+      "form": "Accounts",
+      "filed": "2025-10-30",
+      "financial_year": "2024-25",
+      "unit": "lakhs",
+      "revenue": 1000,
+      "profit": 80
+    }
+  ],
+  "industry": "Logistics"
+}

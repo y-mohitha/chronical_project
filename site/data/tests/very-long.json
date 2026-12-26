@@ -1,0 +1,625 @@
+{
+ "note": "This company and every figure are made up.",
+ "company": "Shree Venkateshwara Lakshminarasimha Agricultural Implements, Precision Packaging Machinery and Allied Industrial Exports (India) Private Limited",
+ "filings": [
+  {
+   "id": "V1",
+   "form": "Incorporation",
+   "filed": "1987-05-04",
+   "financial_year": null,
+   "directors": [
+    "Lakshminarasimhan Venkatasubramanian Iyer",
+    "Padmavathi Krishnamoorthy"
+   ],
+   "capital_inr": 200000
+  },
+  {
+   "id": "V2",
+   "form": "Accounts",
+   "filed": "1988-10-28",
+   "financial_year": "1987-88",
+   "unit": "lakhs",
+   "revenue": 12.3,
+   "profit": 0
+  },
+  {
+   "id": "V3",
+   "form": "Annual return",
+   "filed": "1988-11-27",
+   "financial_year": "1987-88",
+   "shareholders": 2
+  },
+  {
+   "id": "V4",
+   "form": "Accounts",
+   "filed": "1989-10-28",
+   "financial_year": "1988-89",
+   "unit": "lakhs",
+   "revenue": 12.4,
+   "profit": -0.2
+  },
+  {
+   "id": "V5",
+   "form": "Annual return",
+   "filed": "1989-11-27",
+   "financial_year": "1988-89",
+   "shareholders": 2
+  },
+  {
+   "id": "V6",
+   "form": "Accounts",
+   "filed": "1990-10-28",
+   "financial_year": "1989-90",
+   "unit": "lakhs",
+   "revenue": 15.8,
+   "profit": 0.2
+  },
+  {
+   "id": "V7",
+   "form": "Annual return",
+   "filed": "1990-11-27",
+   "financial_year": "1989-90",
+   "shareholders": 2
+  },
+  {
+   "id": "V8",
+   "form": "Accounts",
+   "filed": "1991-10-28",
+   "financial_year": "1990-91",
+   "unit": "lakhs",
+   "revenue": 19.1,
+   "profit": 1.3
+  },
+  {
+   "id": "V9",
+   "form": "Annual return",
+   "filed": "1991-11-27",
+   "financial_year": "1990-91",
+   "shareholders": 2
+  },
+  {
+   "id": "V10",
+   "form": "Accounts",
+   "filed": "1992-10-28",
+   "financial_year": "1991-92",
+   "unit": "lakhs",
+   "revenue": 18.5,
+   "profit": 2.1
+  },
+  {
+   "id": "V11",
+   "form": "Annual return",
+   "filed": "1992-11-27",
+   "financial_year": "1991-92",
+   "shareholders": 2
+  },
+  {
+   "id": "V12",
+   "form": "Accounts",
+   "filed": "1993-10-28",
+   "financial_year": "1992-93",
+   "unit": "lakhs",
+   "revenue": 20.2,
+   "profit": 2.2
+  },
+  {
+   "id": "V13",
+   "form": "Annual return",
+   "filed": "1993-11-27",
+   "financial_year": "1992-93",
+   "shareholders": 2
+  },
+  {
+   "id": "V14",
+   "form": "Accounts",
+   "filed": "1994-10-28",
+   "financial_year": "1993-94",
+   "unit": "lakhs",
+   "revenue": 26.3,
+   "profit": 1.6
+  },
+  {
+   "id": "V15",
+   "form": "Annual return",
+   "filed": "1994-11-27",
+   "financial_year": "1993-94",
+   "shareholders": 3
+  },
+  {
+   "id": "V16",
+   "form": "Accounts",
+   "filed": "1995-10-28",
+   "financial_year": "1994-95",
+   "unit": "lakhs",
+   "revenue": 29.6,
+   "profit": 0.1
+  },
+  {
+   "id": "V17",
+   "form": "Annual return",
+   "filed": "1995-11-27",
+   "financial_year": "1994-95",
+   "shareholders": 3
+  },
+  {
+   "id": "V18",
+   "form": "Accounts",
+   "filed": "1996-10-28",
+   "financial_year": "1995-96",
+   "unit": "lakhs",
+   "revenue": 28.4,
+   "profit": -0.6
+  },
+  {
+   "id": "V19",
+   "form": "Annual return",
+   "filed": "1996-11-27",
+   "financial_year": "1995-96",
+   "shareholders": 3
+  },
+  {
+   "id": "V20",
+   "form": "Accounts",
+   "filed": "1997-10-28",
+   "financial_year": "1996-97",
+   "unit": "lakhs",
+   "revenue": 33.5,
+   "profit": 0.4
+  },
+  {
+   "id": "V21",
+   "form": "Annual return",
+   "filed": "1997-11-27",
+   "financial_year": "1996-97",
+   "shareholders": 3
+  },
+  {
+   "id": "V22",
+   "form": "Accounts",
+   "filed": "1998-10-28",
+   "financial_year": "1997-98",
+   "unit": "lakhs",
+   "revenue": 43,
+   "profit": 3.1
+  },
+  {
+   "id": "V23",
+   "form": "Annual return",
+   "filed": "1998-11-27",
+   "financial_year": "1997-98",
+   "shareholders": 3
+  },
+  {
+   "id": "V24",
+   "form": "Accounts",
+   "filed": "1999-10-28",
+   "financial_year": "1998-99",
+   "unit": "lakhs",
+   "revenue": 44.9,
+   "profit": 5.2
+  },
+  {
+   "id": "V25",
+   "form": "Annual return",
+   "filed": "1999-11-27",
+   "financial_year": "1998-99",
+   "shareholders": 3
+  },
+  {
+   "id": "V26",
+   "form": "Accounts",
+   "filed": "2000-10-28",
+   "financial_year": "1999-00",
+   "unit": "lakhs",
+   "revenue": 44.7,
+   "profit": 4.9
+  },
+  {
+   "id": "V27",
+   "form": "Annual return",
+   "filed": "2000-11-27",
+   "financial_year": "1999-00",
+   "shareholders": 4
+  },
+  {
+   "id": "V28",
+   "form": "Accounts",
+   "filed": "2001-10-28",
+   "financial_year": "2000-01",
+   "unit": "lakhs",
+   "revenue": 56,
+   "profit": 3.3
+  },
+  {
+   "id": "V29",
+   "form": "Annual return",
+   "filed": "2001-11-27",
+   "financial_year": "2000-01",
+   "shareholders": 4
+  },
+  {
+   "id": "V30",
+   "form": "Accounts",
+   "filed": "2002-10-28",
+   "financial_year": "2001-02",
+   "unit": "lakhs",
+   "revenue": 69,
+   "profit": 0.1
+  },
+  {
+   "id": "V31",
+   "form": "Annual return",
+   "filed": "2002-11-27",
+   "financial_year": "2001-02",
+   "shareholders": 4
+  },
+  {
+   "id": "V32",
+   "form": "Accounts",
+   "filed": "2003-10-28",
+   "financial_year": "2002-03",
+   "unit": "lakhs",
+   "revenue": 67.8,
+   "profit": -1.3
+  },
+  {
+   "id": "V33",
+   "form": "Annual return",
+   "filed": "2003-11-27",
+   "financial_year": "2002-03",
+   "shareholders": 4
+  },
+  {
+   "id": "V34",
+   "form": "Accounts",
+   "filed": "2004-10-28",
+   "financial_year": "2003-04",
+   "unit": "lakhs",
+   "revenue": 72.2,
+   "profit": 0.9
+  },
+  {
+   "id": "V35",
+   "form": "Annual return",
+   "filed": "2004-11-27",
+   "financial_year": "2003-04",
+   "shareholders": 4
+  },
+  {
+   "id": "V36",
+   "form": "Accounts",
+   "filed": "2005-10-28",
+   "financial_year": "2004-05",
+   "unit": "lakhs",
+   "revenue": 93.5,
+   "profit": 6.8
+  },
+  {
+   "id": "V37",
+   "form": "Annual return",
+   "filed": "2005-11-27",
+   "financial_year": "2004-05",
+   "shareholders": 4
+  },
+  {
+   "id": "V38",
+   "form": "Accounts",
+   "filed": "2006-10-28",
+   "financial_year": "2005-06",
+   "unit": "lakhs",
+   "revenue": 107.7,
+   "profit": 12.5
+  },
+  {
+   "id": "V39",
+   "form": "Annual return",
+   "filed": "2006-11-27",
+   "financial_year": "2005-06",
+   "shareholders": 5
+  },
+  {
+   "id": "V40",
+   "form": "Accounts",
+   "filed": "2007-10-28",
+   "financial_year": "2006-07",
+   "unit": "lakhs",
+   "revenue": 103.4,
+   "profit": 11.3
+  },
+  {
+   "id": "V41",
+   "form": "Annual return",
+   "filed": "2007-11-27",
+   "financial_year": "2006-07",
+   "shareholders": 5
+  },
+  {
+   "id": "V42",
+   "form": "Accounts",
+   "filed": "2008-10-28",
+   "financial_year": "2007-08",
+   "unit": "lakhs",
+   "revenue": 119.1,
+   "profit": 6.9
+  },
+  {
+   "id": "V43",
+   "form": "Annual return",
+   "filed": "2008-11-27",
+   "financial_year": "2007-08",
+   "shareholders": 5
+  },
+  {
+   "id": "V44",
+   "form": "Accounts",
+   "filed": "2009-10-28",
+   "financial_year": "2008-09",
+   "unit": "lakhs",
+   "revenue": 154.1,
+   "profit": 0.1
+  },
+  {
+   "id": "V45",
+   "form": "Annual return",
+   "filed": "2009-11-27",
+   "financial_year": "2008-09",
+   "shareholders": 5
+  },
+  {
+   "id": "V46",
+   "form": "Accounts",
+   "filed": "2010-10-28",
+   "financial_year": "2009-10",
+   "unit": "lakhs",
+   "revenue": 164.2,
+   "profit": -3.2
+  },
+  {
+   "id": "V47",
+   "form": "Annual return",
+   "filed": "2010-11-27",
+   "financial_year": "2009-10",
+   "shareholders": 5
+  },
+  {
+   "id": "V48",
+   "form": "Accounts",
+   "filed": "2011-10-28",
+   "financial_year": "2010-11",
+   "unit": "lakhs",
+   "revenue": 161.3,
+   "profit": 2.1
+  },
+  {
+   "id": "V49",
+   "form": "Annual return",
+   "filed": "2011-11-27",
+   "financial_year": "2010-11",
+   "shareholders": 5
+  },
+  {
+   "id": "V50",
+   "form": "Accounts",
+   "filed": "2012-10-28",
+   "financial_year": "2011-12",
+   "unit": "lakhs",
+   "revenue": 198.8,
+   "profit": 14.6
+  },
+  {
+   "id": "V51",
+   "form": "Annual return",
+   "filed": "2012-11-27",
+   "financial_year": "2011-12",
+   "shareholders": 6
+  },
+  {
+   "id": "V52",
+   "form": "Accounts",
+   "filed": "2013-10-28",
+   "financial_year": "2012-13",
+   "unit": "lakhs",
+   "revenue": 248.8,
+   "profit": 28.9
+  },
+  {
+   "id": "V53",
+   "form": "Annual return",
+   "filed": "2013-11-27",
+   "financial_year": "2012-13",
+   "shareholders": 6
+  },
+  {
+   "id": "V54",
+   "form": "Accounts",
+   "filed": "2014-10-28",
+   "financial_year": "2013-14",
+   "unit": "lakhs",
+   "revenue": 247.9,
+   "profit": 27
+  },
+  {
+   "id": "V55",
+   "form": "Annual return",
+   "filed": "2014-11-27",
+   "financial_year": "2013-14",
+   "shareholders": 6
+  },
+  {
+   "id": "V56",
+   "form": "Accounts",
+   "filed": "2015-10-28",
+   "financial_year": "2014-15",
+   "unit": "lakhs",
+   "revenue": 258.6,
+   "profit": 14.7
+  },
+  {
+   "id": "V57",
+   "form": "Annual return",
+   "filed": "2015-11-27",
+   "financial_year": "2014-15",
+   "shareholders": 6
+  },
+  {
+   "id": "V58",
+   "form": "Accounts",
+   "filed": "2016-10-28",
+   "financial_year": "2015-16",
+   "unit": "lakhs",
+   "revenue": 332.5,
+   "profit": -0.1
+  },
+  {
+   "id": "V59",
+   "form": "Annual return",
+   "filed": "2016-11-27",
+   "financial_year": "2015-16",
+   "shareholders": 6
+  },
+  {
+   "id": "V60",
+   "form": "Accounts",
+   "filed": "2017-10-28",
+   "financial_year": "2016-17",
+   "unit": "lakhs",
+   "revenue": 391.3,
+   "profit": -7.6
+  },
+  {
+   "id": "V61",
+   "form": "Annual return",
+   "filed": "2017-11-27",
+   "financial_year": "2016-17",
+   "shareholders": 6
+  },
+  {
+   "id": "V62",
+   "form": "Accounts",
+   "filed": "2018-10-28",
+   "financial_year": "2017-18",
+   "unit": "lakhs",
+   "revenue": 376.3,
+   "profit": 5.3
+  },
+  {
+   "id": "V63",
+   "form": "Annual return",
+   "filed": "2018-11-27",
+   "financial_year": "2017-18",
+   "shareholders": 7
+  },
+  {
+   "id": "V64",
+   "form": "Accounts",
+   "filed": "2019-10-28",
+   "financial_year": "2018-19",
+   "unit": "lakhs",
+   "revenue": 424,
+   "profit": 31.6
+  },
+  {
+   "id": "V65",
+   "form": "Annual return",
+   "filed": "2019-11-27",
+   "financial_year": "2018-19",
+   "shareholders": 7
+  },
+  {
+   "id": "V66",
+   "form": "Accounts",
+   "filed": "2020-10-28",
+   "financial_year": "2019-20",
+   "unit": "lakhs",
+   "revenue": 550.8,
+   "profit": 64.2
+  },
+  {
+   "id": "V67",
+   "form": "Annual return",
+   "filed": "2020-11-27",
+   "financial_year": "2019-20",
+   "shareholders": 7
+  },
+  {
+   "id": "V68",
+   "form": "Accounts",
+   "filed": "2021-10-28",
+   "financial_year": "2020-21",
+   "unit": "lakhs",
+   "revenue": 600.2,
+   "profit": 65
+  },
+  {
+   "id": "V69",
+   "form": "Annual return",
+   "filed": "2021-11-27",
+   "financial_year": "2020-21",
+   "shareholders": 7
+  },
+  {
+   "id": "V70",
+   "form": "Accounts",
+   "filed": "2022-10-28",
+   "financial_year": "2021-22",
+   "unit": "lakhs",
+   "revenue": 583.1,
+   "profit": 32.5
+  },
+  {
+   "id": "V71",
+   "form": "Annual return",
+   "filed": "2022-11-27",
+   "financial_year": "2021-22",
+   "shareholders": 7
+  },
+  {
+   "id": "V72",
+   "form": "Accounts",
+   "filed": "2023-10-28",
+   "financial_year": "2022-23",
+   "unit": "lakhs",
+   "revenue": 706.2,
+   "profit": -0.8
+  },
+  {
+   "id": "V73",
+   "form": "Annual return",
+   "filed": "2023-11-27",
+   "financial_year": "2022-23",
+   "shareholders": 7
+  },
+  {
+   "id": "V74",
+   "form": "Accounts",
+   "filed": "2024-10-28",
+   "financial_year": "2023-24",
+   "unit": "lakhs",
+   "revenue": 895.2,
+   "profit": -17.2
+  },
+  {
+   "id": "V75",
+   "form": "Annual return",
+   "filed": "2024-11-27",
+   "financial_year": "2023-24",
+   "shareholders": 8
+  },
+  {
+   "id": "V76",
+   "form": "Accounts",
+   "filed": "2025-10-28",
+   "financial_year": "2024-25",
+   "unit": "lakhs",
+   "revenue": 907.2,
+   "profit": 13.6
+  },
+  {
+   "id": "V77",
+   "form": "Annual return",
+   "filed": "2025-11-27",
+   "financial_year": "2024-25",
+   "shareholders": 8
+  }
+ ]
+}

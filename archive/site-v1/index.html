@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Company story from its filings | FileSure</title>
+<meta name="description" content="A company’s filings, told as a story: what happened each year, how revenue and profit changed, and what to double-check.">
+<meta name="theme-color" content="#ffffff">
+<link rel="preload" href="fonts/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<script defer src="vendor/gsap.min.js"></script>
+<script defer src="vendor/ScrollTrigger.min.js"></script>
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the story</a>
+<header class="mast container">
+  <a class="wordmark" href="./" aria-label="FileSure, start again">FILESURE</a>
+  <button class="btn btn-quiet" type="button" data-open>Open a company</button>
+</header>
+<main id="main" tabindex="-1">
+  <noscript><p class="container blank">This page reads the filings in your browser, so it needs JavaScript. Turn it on and reload.</p></noscript>
+
+  <section class="state container" id="state" hidden></section>
+
+  <div id="report" hidden>
+    <div class="hero-wrap"><section class="hero container">
+      <div class="hero-head"><p class="company" id="company"></p><h1 id="headline"></h1></div>
+      <div class="hero-side">
+        <p class="summary" id="summary"></p>
+        <p class="actions"><button class="btn btn-main" type="button" id="start">Read the story</button><a id="tochecks" href="#checks"></a></p>
+      </div>
+    </section></div>
+
+    <section class="track" id="track" aria-label="Year by year">
+      <div class="stage" id="stage"><div class="container stage-in">
+        <div class="legend" id="legend"></div>
+        <div class="chart" id="chart"></div>
+        <div class="panel" id="panel"></div>
+      </div></div>
+    </section>
+
+    <figure class="scene container" id="scene" hidden></figure>
+
+    <section class="keeps" id="keeps"><div class="container keeps-in"></div></section>
+    <section class="people container" id="people"></section>
+    <section class="checks" id="checks"><div class="container"></div></section>
+    <section class="record container" id="record"></section>
+  </div>
+</main>
+<footer class="foot"><div class="container foot-in">
+  <p class="foot-ask">Have another company’s filings?</p>
+  <button class="btn btn-light" type="button" data-open>Open a company</button>
+  <p class="foot-note" id="footnote"></p>
+</div></footer>
+
+<dialog id="open" aria-labelledby="open-title">
+  <div class="open-top"><h2 id="open-title">Open a company</h2><button class="btn btn-quiet" type="button" id="close">Close</button></div>
+  <div class="open-error" id="open-error" role="alert" hidden></div>
+  <label class="drop" id="drop"><input type="file" id="file" accept=".json,application/json"><span class="drop-title">Choose a filings file</span><span class="drop-hint">Or drop it here. It stays on your device.</span></label>
+  <h3>Two example companies</h3>
+  <div class="picks"><button type="button" data-file="tarangini-packaging">Tarangini Packaging</button><button type="button" data-file="coral-bay-logistics">Coral Bay Logistics</button></div>
+  <h3>Files that go wrong</h3>
+  <div class="picks"><button type="button" data-file="tests/empty">No filings</button><button type="button" data-file="tests/broken">Broken file</button><button type="button" data-file="tests/bad-records">Some bad entries</button><button type="button" data-file="tests/very-long">38 years, long name</button></div>
+</dialog>
+</body>
+</html>

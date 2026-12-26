@@ -1,0 +1,39 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Year ledger</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap"><link rel="stylesheet" href="base.css">
+<style>
+main{max-width:1200px;margin:auto;padding:0 24px 96px}
+.lead{padding:56px 0 48px;max-width:860px}.co{font-size:17px;color:var(--ink);font-weight:500;margin-bottom:14px}
+h1{font-size:clamp(32px,4.6vw,54px)}.lead .sum{font-size:19px;margin-top:20px;max-width:62ch}
+.grid{display:grid;grid-template-columns:84px minmax(0,1fr) minmax(0,340px) 210px;column-gap:28px}
+.head{position:sticky;top:0;background:#fff;z-index:2;border-bottom:1px solid var(--ink);padding:14px 0 10px;font-size:14px;font-weight:500;color:var(--ink)}
+.row{border-bottom:1px solid var(--line);padding:22px 0;align-items:start}
+.yr{font-weight:600;color:var(--ink);font-size:17px;line-height:1.5}
+.what h3{font-size:19px;letter-spacing:-.01em;line-height:1.35}.what p{margin-top:4px;max-width:46ch}
+.note{display:block;margin-top:10px;padding:8px 12px;background:var(--flag-bg);color:var(--flag);font-size:15px;border-radius:6px;text-decoration:none;width:fit-content}.note:hover{text-decoration:underline}
+.note.quiet{background:none;padding:0;color:var(--mute)}
+.bar{height:22px;border-radius:0 4px 4px 0;background:var(--orchid);min-width:3px}.track{height:28px;display:flex;align-items:center}
+.empty{height:22px;width:100%;border:1.5px dashed #c4b0ca;border-radius:4px}
+.pt{position:relative}.pt i{position:absolute;height:22px;top:3px;background:var(--ink);border-radius:0 4px 4px 0;left:22%}.pt i.neg{background:var(--loss);border-radius:4px 0 0 4px}.pt:before{content:"";position:absolute;left:22%;top:-2px;bottom:-2px;width:1px;background:#9aa3af}
+.val{font-size:16px;font-weight:500}.val small{font-size:14px;color:var(--mute);font-weight:400}.lab{display:none}
+details{margin-top:8px;font-size:15px}summary{cursor:pointer;color:var(--orchid-d);width:fit-content;padding:6px 0}details li{padding:4px 0;color:var(--text)}
+.checks{padding-top:80px}.checks h2{font-size:34px}.checks>p{margin:10px 0 28px;font-size:18px;max-width:60ch}
+.ck{border-top:1px solid var(--line);padding:24px 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 48px;scroll-margin-top:16px}
+.ck h3{font-size:19px;line-height:1.35}.st{font-size:15px;color:var(--ok);margin-top:4px}.st.w{color:var(--flag);font-weight:500}
+.sw{color:var(--ink);font-size:17px;font-weight:500}.sw s{color:var(--mute);font-weight:400;margin-right:10px}.ck p{margin-top:6px;max-width:56ch}
+@media(max-width:860px){main{padding:0 16px 64px}.lead{padding:32px 0 28px}.lead .sum{font-size:17px}.head{display:none}
+.row{grid-template-columns:1fr 1fr;column-gap:20px;padding:24px 0}.yr,.what{grid-column:1/-1}.yr{color:var(--orchid-d);font-size:16px}.what h3{font-size:20px}
+.fig{display:flex;flex-direction:column;margin-top:8px}.fig .lab{display:block;font-size:15px;color:var(--mute)}.fig .val{order:1}.fig .track{order:2;height:20px;margin-top:4px}.bar,.empty{height:16px}.pt i{height:16px;top:2px}
+.fig.gap2{display:none}.ck{display:block}.sw{margin-top:12px}.checks{padding-top:56px}.checks h2{font-size:27px}summary{padding:10px 0}}
+</style>
+<header class="top"><div><a class="logo" href="#">FILESURE</a><button class="find">Find a company</button></div></header>
+<main><section class="lead"><p class="co">Tarangini Packaging Private Limited</p><h1>From ₹18 lakh to ₹11 crore in sales, with one setback on the way</h1>
+<p class="sum">In 2024-25 the company made <strong>₹1.02 crore</strong> profit on <strong>₹11.25 crore</strong> of sales. Before you rely on these numbers, <a href="#checks">three things in its filings need checking</a>.</p></section>
+<div class="grid head"><span>Year</span><span>What happened</span><span>Revenue</span><span>Profit or loss</span></div><div id="rows"></div>
+<section class="checks" id="checks"><h2>Problems we found in the filings</h2><p>What the company filed, what we show instead, and why.</p><div id="cks"></div></section>
+<p class="made" style="margin-top:32px">This company and every figure are made up. Financial years run April to March.</p></main>
+<script src="data.js"></script><script>
+rows.innerHTML=Y.map(d=>{const g=d.r==null;return `<article class="grid row"><div class="yr">${d.y}</div><div class="what"><h3>${d.t}</h3><p>${d.s}</p>${d.n?`<a class="note ${d.k=='rev'?'quiet':''}" href="#${d.k}">${d.n}</a>`:''}<details><summary>See ${d.f.length} filing${d.f.length>1?'s':''}</summary><ul>${d.f.map(x=>`<li>${x[0]}: ${x[1]}</li>`).join('')}</ul></details></div>
+<div class="fig"><span class="lab">Revenue</span><div class="track">${g?'<div class="empty"></div>':`<div class="bar ${d.k=='fix'?'hatch':''}" style="width:${d.r/1124.6*100}%"></div>`}</div><div class="val num">${money(d.r)}${d.k=='fix'?' <small>our reading</small>':''}</div></div>
+<div class="fig ${g?'gap2':''}"><span class="lab">${d.p<0?'Loss':'Profit'}</span><div class="track pt" style="display:block">${g?'':`<i class="${d.p<0?'neg':''}" style="width:${Math.abs(d.p)/102.3*78}%;${d.p<0?`left:${22-Math.abs(d.p)/102.3*78}%`:''}"></i>`}</div><div class="val num">${money(d.p)}</div></div></article>`}).join('');
+cks.innerHTML=NOTES.map(n=>`<article class="ck" id="${n.id}"><div><h3>${n.h}</h3><p class="st ${n.c=='Settled'?'':'w'}">${n.c}</p></div><div><div class="sw">${n.id=='gap'||n.id=='unit'||n.id=='dup'?`${n.a}. `:`<s>${n.a}</s>`} ${n.b}</div><p>${n.w}</p></div></article>`).join('');
+</script></html>

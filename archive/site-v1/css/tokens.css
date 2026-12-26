@@ -1,0 +1,19 @@
+/* Brand values measured on filesure.in: Geist, navy ink, orchid accent. */
+@font-face { font-family: "Geist"; src: url("../fonts/geist-latin-ext-wght-normal.woff2") format("woff2"); font-weight: 100 900; font-display: swap; unicode-range: U+0100-02BA, U+1E00-1E9F, U+20A0-20AB, U+20AD-20C0, U+2113; }
+@font-face { font-family: "Geist"; src: url("../fonts/geist-latin-wght-normal.woff2") format("woff2"); font-weight: 100 900; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+:root {
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px;
+  --text-xs: 0.8125rem; --text-sm: 0.9375rem; --text-md: 1.0625rem; --text-lg: 1.25rem; --text-xl: 1.75rem;
+  --text-display: clamp(2.125rem, 3.9vw + 0.75rem, 4rem); --text-section: clamp(1.875rem, 2.6vw + 1rem, 3.25rem); --text-title: clamp(1.625rem, 1.2vw + 1.1rem, 2.25rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --dur-short: 200ms;
+  --container: 1360px; --gutter: 64px; --section-gap: 144px;
+  --color-paper: #ffffff; --color-wash: #f6eff8; --color-wash-2: #ead9ef;
+  --color-ink: #192839; --color-ink-2: #46505e; --color-muted: #5f6673; --color-rule: #dfe3ea; --color-axis: #a48bad;
+  --color-accent: #a860b9; --color-accent-deep: #864d94; --color-accent-ink: #ffffff; --color-accent-pale: #dcbce4; --color-focus: #864d94;
+  --color-loss: #c81e1e; --color-flag: #8f4500; --color-flag-bg: #fff1e0; --color-settled: #126b33;
+  --color-night: #192839; --color-night-ink: #ffffff; --color-night-2: #c6cfdb; --color-night-rule: #3d4c5e; --color-night-accent: #d59be3; --color-night-loss: #ff8f86;
+  --font-display: "Geist", ui-sans-serif, system-ui, sans-serif; --font-body: var(--font-display);
+  --radius-control: 7px; --radius-panel: 14px;
+}
+@media (max-width: 60rem) { :root { --gutter: 24px; --section-gap: 104px; } }
+@media (max-width: 40rem) { :root { --gutter: 16px; --section-gap: 80px; } }

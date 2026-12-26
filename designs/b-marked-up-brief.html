@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Marked-up brief</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap"><link rel="stylesheet" href="base.css">
+<style>
+main{max-width:1080px;margin:auto;padding:56px 24px 96px}.r{display:grid;grid-template-columns:minmax(0,640px) 300px;gap:24px 80px;align-items:start}
+.co{color:var(--ink);font-weight:500;margin-bottom:12px}h1{font-size:clamp(30px,4vw,46px)}.b{font-size:20px;line-height:1.65}.b h2{font-size:25px;margin-bottom:8px}.r+.r{margin-top:44px}
+mark{background:linear-gradient(transparent 58%,#ecd6f1 58%);color:var(--ink);font-weight:500}mark.w{background:linear-gradient(transparent 58%,#ffd9ae 58%)}
+aside{font-size:15px;border-left:3px solid #ffb765;padding:2px 0 2px 16px;margin-top:38px}aside strong{display:block}aside s{color:var(--mute)}aside.q{border-color:#d9b8e1}
+svg{width:100%;height:auto;margin:40px 0 44px;display:block;overflow:visible}svg text{font:500 15px Geist,sans-serif;fill:var(--ink)}
+@media(max-width:860px){main{padding:32px 16px 64px}.r{display:block}.b{font-size:18px}.b h2{font-size:23px}aside{margin-top:16px}svg{margin:24px 0 32px}svg text{font-size:26px}}
+</style>
+<header class="top"><div><a class="logo" href="#">FILESURE</a><button class="find">Find a company</button></div></header>
+<main><div class="r"><div><p class="co">Tarangini Packaging Private Limited</p><h1>A packaging company that fell in 2020, came back, and now sells ₹11 crore a year</h1></div></div>
+<svg id="sv" viewBox="0 0 1000 250" role="img" aria-label="Revenue from 18.4 lakh in 2016-17 to 11.25 crore in 2024-25, with 2020-21 missing"></svg>
+<div class="r"><div class="b"><h2>Starting out, 2016 to 2019</h2><p>Meera Joshi and Arvind Rao opened the company in July 2016 with ₹1 lakh. The first year lost a little. The second made <mark>₹4.1 lakh</mark>. By 2018-19 sales had passed <mark>₹2 crore</mark>, and new shares brought in ₹45 lakh.</p></div><aside class="q"><strong>Same filing, sent twice</strong>S1081 appears in two copies. We count it once.</aside></div>
+<div class="r"><div class="b"><h2>The setback, 2019 to 2021</h2><p>Sales slipped 8% and the year ended with a loss of <mark>₹22.6 lakh</mark>. A <mark class="w">₹1.2 crore loan</mark> from Sample Bank was registered in January 2020. Arvind Rao left that December and Farah Khan joined. For 2020-21 there are <mark class="w">no accounts at all</mark>.</p></div><aside><strong>Loan dates don’t add up</strong>Repaid <s>30 Jun 2019</s>, seven months before it was registered. The year may be mistyped.</aside></div>
+<div class="r"><div class="b"><h2>The climb, 2021 to 2025</h2><p>The company came back at twice its old size. Sales reached ₹4.13 crore, then ₹6.38 crore, then <mark class="w">₹8.91 crore</mark>. In 2024-25 it sold <mark>₹11.25 crore</mark> and kept <mark>₹1.02 crore</mark> as profit, about 9 paise of every rupee.</p></div><aside><strong>Probably the wrong unit</strong><s>₹8.91 lakh</s> as filed. We read it as ₹8.91 crore, because the years on either side are in crore.</aside></div>
+<p class="made" style="margin-top:56px">This company and every figure are made up.</p></main>
+<script src="data.js"></script><script>
+const X=i=>20+i*118,Yy=v=>205-v/1124.6*170,seg=a=>`<polyline fill="none" stroke="#a860b9" stroke-width="3" stroke-linejoin="round" points="${a.map(i=>X(i)+','+Yy(Y[i].r)).join(' ')}"/>`;
+sv.innerHTML=`<line x1="20" x2="964" y1="206" y2="206" stroke="#d1d5db"/><rect x="${X(3)+14}" y="20" width="${236-28}" height="185" fill="#fff4e8"/><text x="${X(4)}" y="120" text-anchor="middle" style="fill:#a34f00">No accounts</text>`+seg([0,1,2,3])+seg([5,6,7,8])+Y.map((d,i)=>d.r==null?'':`<circle cx="${X(i)}" cy="${Yy(d.r)}" r="6" fill="${d.k=='fix'?'#fff':'#a860b9'}" stroke="#a860b9" stroke-width="3"/>`).join('')+`<text x="20" y="180">₹18.4 lakh</text><text x="${X(8)-14}" y="28" text-anchor="end">₹11.25 crore</text><text x="20" y="238">2016-17</text><text x="964" y="238" text-anchor="end">2024-25</text>`</script></html>

@@ -1,0 +1,21 @@
+@font-face { font-family: "Newsreader"; src: url("../fonts/newsreader-latin-ext-opsz-normal.woff2") format("woff2"); font-weight: 200 800; font-display: swap; unicode-range: U+0100-02BA, U+1E00-1E9F, U+20A0-20AB, U+20AD-20C0, U+2113; }
+@font-face { font-family: "Newsreader"; src: url("../fonts/newsreader-latin-opsz-normal.woff2") format("woff2"); font-weight: 200 800; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+2000-206F, U+20AC, U+2122, U+2212; }
+@font-face { font-family: "Manrope"; src: url("../fonts/manrope-latin-ext-wght-normal.woff2") format("woff2"); font-weight: 200 800; font-display: swap; unicode-range: U+0100-02BA, U+1E00-1E9F, U+20A0-20AB, U+20AD-20C0, U+2113; }
+@font-face { font-family: "Manrope"; src: url("../fonts/manrope-latin-wght-normal.woff2") format("woff2"); font-weight: 200 800; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+2000-206F, U+20AC, U+2122, U+2212; }
+@font-face { font-family: "Inter"; src: url("../fonts/inter-latin-ext-wght-normal.woff2") format("woff2"); font-weight: 100 900; font-display: swap; unicode-range: U+0100-02BA, U+1E00-1E9F, U+20A0-20AB, U+20AD-20C0, U+2113; }
+@font-face { font-family: "Inter"; src: url("../fonts/inter-latin-wght-normal.woff2") format("woff2"); font-weight: 100 900; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+2000-206F, U+20AC, U+2122, U+2212; }
+:root {
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.8125rem; --text-sm: 0.9375rem; --text-md: 1.0625rem; --text-lg: 1.25rem; --text-xl: 1.625rem;
+  --text-display: clamp(3.25rem, 6.1vw, 6.5rem); --text-section: clamp(2.5rem, 4.6vw + 0.5rem, 5rem); --text-title: clamp(2rem, 2.6vw + 0.75rem, 3.25rem); --text-huge: clamp(3.75rem, 10.5vw, 10.5rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --dur-short: 180ms; --dur-long: 500ms;
+  --container: 1376px; --chart-axis: 66px; --fit: var(--text-display); --gutter: 48px; --bar: 64px; --z-bar: 20;
+  --color-night: #101d35; --color-night-2: #1b2b49; --color-night-rule: #38496a; --color-night-text: #ccd6e6;
+  --color-blue: #4169a8; --color-sky: #bdd5f0; --color-ice: #eef3fa; --color-accent: #9854ad; --color-accent-deep: #7f4193; --color-loss-deep: #8f2413; --color-accent-ink: #fffffe; --color-accent-lit: #d9a4e8; --color-paper: #fafaf8; --color-sheet: #fffffe;
+  --color-ink: #101d35; --color-text: #3b475c; --color-muted: #586478; --color-rule: #cfd8e5; --color-loss: #b8331f; --color-loss-lit: #ff9d8a; --color-flag: #7d4a00; --color-flag-bg: #ffedcc; --color-done: #17603a; --color-focus: #9854ad;
+  --color-sage: #d3e4d2; --color-sage-deep: #2f6b4a; --color-rose: #f4d8d5; --color-lilac: #e3dcf3; --color-lilac-deep: #5b4691; --color-amber: #f9e1b0; --color-lift: rgb(16 29 53 / 0.16);
+  --font-display: "Newsreader", Georgia, serif; --font-body: "Manrope", ui-sans-serif, sans-serif; --font-figure: "Inter", ui-sans-serif, sans-serif;
+  --radius: 6px; --radius-lg: 10px;
+}
+@media (max-width: 60rem) { :root { --gutter: 28px; --space-4xl: 104px; --space-3xl: 72px; } }
+@media (max-width: 40rem) { :root { --chart-axis: 44px; --gutter: 18px; --bar: 58px; --space-4xl: 88px; --space-3xl: 60px; --space-2xl: 44px; --space-xl: 28px; } }

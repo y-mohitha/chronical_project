@@ -1,0 +1,75 @@
+{
+ "note": "This is a sample. Replace every entry with your own.",
+ "company": "Your Company Private Limited",
+ "industry": "Manufacturing",
+ "filings": [
+  {
+   "id": "1",
+   "form": "Incorporation",
+   "filed": "2022-06-15",
+   "financial_year": null,
+   "directors": [
+    "First Director",
+    "Second Director"
+   ],
+   "capital_inr": 100000
+  },
+  {
+   "id": "2",
+   "form": "Accounts",
+   "filed": "2023-10-28",
+   "financial_year": "2022-23",
+   "unit": "lakhs",
+   "revenue": 40,
+   "profit": -2
+  },
+  {
+   "id": "3",
+   "form": "Annual return",
+   "filed": "2023-11-27",
+   "financial_year": "2022-23",
+   "shareholders": 2
+  },
+  {
+   "id": "4",
+   "form": "Loan registered",
+   "filed": "2023-12-05",
+   "financial_year": "2023-24",
+   "lender": "Name of the bank",
+   "amount_inr": 2500000
+  },
+  {
+   "id": "5",
+   "form": "Accounts",
+   "filed": "2024-10-29",
+   "financial_year": "2023-24",
+   "unit": "lakhs",
+   "revenue": 75,
+   "profit": 6
+  },
+  {
+   "id": "6",
+   "form": "Share allotment",
+   "filed": "2025-01-20",
+   "financial_year": "2024-25",
+   "shares": 5000,
+   "raised_inr": 1500000
+  },
+  {
+   "id": "7",
+   "form": "Director joined",
+   "filed": "2025-02-10",
+   "financial_year": "2024-25",
+   "name": "Third Director"
+  },
+  {
+   "id": "8",
+   "form": "Accounts",
+   "filed": "2025-10-30",
+   "financial_year": "2024-25",
+   "unit": "lakhs",
+   "revenue": 120,
+   "profit": 11
+  }
+ ]
+}

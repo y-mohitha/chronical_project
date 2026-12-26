@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chronicle</title>
+<meta name="description" content="A company’s filings, told as a story: what happened each year, how revenue and profit changed, and what to double-check.">
+<meta name="theme-color" content="#101d35">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<script defer src="vendor/gsap.min.js"></script>
+<script defer src="vendor/ScrollTrigger.min.js"></script>
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the story</a>
+<header class="bar" id="bar">
+  <div class="bar-in container">
+    <a class="wordmark" href="./" aria-label="Chronicle, start again">Chronicle</a>
+    <button class="switch" type="button" data-open><span id="switch-name">Open a company</span><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4"/></svg></button>
+    <button class="menu" type="button" id="menu" aria-expanded="false" aria-controls="links">Menu</button>
+    <nav class="links" id="links" aria-label="Sections">
+      <a href="#story">Story</a><a href="#people">People and money</a><a href="#numbers">Behind the numbers<span class="count" id="open-count"></span></a><a href="#today">Today</a>
+      <button class="btn btn-line" type="button" data-report>Download report</button>
+      <button class="btn btn-main" type="button" data-open>Open a company</button>
+    </nav>
+  </div>
+  <div class="progress" aria-hidden="true"><i id="progress"></i></div>
+</header>
+<main id="main" tabindex="-1">
+  <noscript><p class="container blank">This page reads the filings in your browser, so it needs JavaScript. Turn it on and reload.</p></noscript>
+  <section class="welcome" id="state" aria-label="Welcome" hidden></section>
+  <div id="report" hidden>
+    <section class="cover" id="cover"></section>
+    <section class="story" id="story" data-tone="ice" data-mode="story" aria-label="The story, year by year">
+      <div class="story-head container"><h2 id="story-title"></h2><ol class="contents" id="contents" aria-label="Chapters"></ol></div>
+      <div class="story-in container">
+        <div class="stage" id="stage">
+          <div class="stage-bar">
+            <div class="seg" role="group" aria-label="How to read the figures"><button type="button" data-mode="story" aria-pressed="true">Story</button><button type="button" data-mode="explore" aria-pressed="false">Explore</button></div>
+            <div class="legend" id="legend"></div>
+          </div>
+          <div class="chart" id="chart"></div>
+          <div class="years" id="years"></div>
+        </div>
+        <div class="chapters" id="chapters"></div>
+        <div class="explore" id="explore" hidden></div>
+      </div>
+    </section>
+    <section class="kept" id="kept"></section>
+    <section class="people container" id="people"></section>
+    <section class="numbers" id="numbers"><div class="container numbers-in"></div></section>
+    <section class="today container" id="today"></section>
+  </div>
+</main>
+<footer class="foot" id="foot"></footer>
+
+<dialog class="opener" id="open" aria-labelledby="open-title">
+  <div class="dialog-top"><h2 id="open-title">Open a company</h2><button class="btn btn-quiet" type="button" data-close>Close</button></div>
+  <div class="open-error" id="open-error" role="alert" hidden></div>
+  <label class="drop" id="drop"><input type="file" id="file" accept=".json,application/json"><span class="drop-title">Choose a filings file</span><span>Or drop it here. It must be a .json file, up to 5 MB, and it stays on your device.</span></label>
+  <details class="help"><summary>What goes in a filings file?</summary>
+    <p>One company’s name and a list of its filings: accounts, annual returns, share issues, loans and changes of director. Accounts need a year, a unit, revenue and profit.</p>
+    <p>PDFs and spreadsheets won’t open here. Download the sample, replace its entries with yours in any text editor, then open it above.</p>
+    <p><a href="data/sample-filings.json" download="sample-filings.json">Download a sample file</a></p>
+  </details>
+  <h3>Example companies</h3>
+  <div class="picks"><button type="button" data-file="tarangini-packaging">Tarangini Packaging</button><button type="button" data-file="coral-bay-logistics">Coral Bay Logistics</button></div>
+</dialog>
+<dialog class="evidence" id="evidence" aria-labelledby="evidence-title"><div class="dialog-top"><h2 id="evidence-title"></h2><button class="btn btn-quiet" type="button" data-close>Close</button></div><div id="evidence-body"></div></dialog>
+<dialog class="insight" id="insight" aria-labelledby="insight-title"><div class="insight-sheet" aria-hidden="true"></div><div class="insight-in" id="insight-in"></div></dialog>
+<p class="toast" id="toast" role="status"></p>
+</body>
+</html>

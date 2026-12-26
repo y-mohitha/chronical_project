@@ -1,0 +1,16 @@
+/* Tokens measured from filesure.in: Geist, navy ink, orchid accent, 6-7px control radius */
+:root{--ink:#192839;--text:#545454;--mute:#6b6e78;--orchid:#a860b9;--orchid-d:#864d94;--wash:#f6eff8;--line:#e2e8f0;--loss:#c81e1e;--flag:#a34f00;--flag-bg:#fff4e8;--ok:#15803d}
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font:400 16px/1.55 Geist,system-ui,sans-serif;color:var(--text);background:#fff}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0}ul,ol{list-style:none}
+h1,h2,h3,strong{color:var(--ink);font-weight:600}h1{letter-spacing:-.032em;line-height:1.08;text-wrap:balance}h2{letter-spacing:-.02em;line-height:1.2}
+a{color:var(--orchid-d);text-underline-offset:3px}button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--orchid);outline-offset:2px;border-radius:4px}
+.top{border-bottom:1px solid var(--line)}.top>div{max-width:1200px;margin:auto;padding:0 24px;height:60px;display:flex;align-items:center;gap:24px}
+.logo{font-weight:700;font-size:20px;letter-spacing:-.01em;color:var(--orchid);text-decoration:none}
+.find{margin-left:auto;border:1px solid #d1d5db;border-radius:7px;padding:8px 14px;color:var(--mute);font-size:14px;background:#fff;min-height:40px}
+.num{font-variant-numeric:tabular-nums;color:var(--ink)}
+.hatch{background:repeating-linear-gradient(135deg,var(--orchid) 0 4px,#dcbce4 4px 8px)!important}
+.made{font-size:14px;color:var(--mute)}
+@media(max-width:700px){.top>div{padding:0 16px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
